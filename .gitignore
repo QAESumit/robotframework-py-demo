@@ -1,0 +1,15 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+
+# Robot Framework outputs & screenshots
+results/
+log.html
+report.html
+output.xml
+*.png
+selenium-screenshot-*.png

@@ -1,0 +1,12 @@
+{
+	"mcpServers": {
+		"robotframework-mcp": {
+			"type": "stdio",
+			"command": "C:\\Users\\Sumit Prasad\\.gemini\\antigravity\\scratch\\robotframework-py-demo\\.venv\\Scripts\\robotframework-mcp.exe",
+			"args": [],
+			"tools": [
+				"*"
+			]
+		}
+	}
+}

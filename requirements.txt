@@ -1,0 +1,6 @@
+# Robot Framework and Selenium dependencies for OrangeHRM testing
+robotframework==7.5.1
+robotframework-seleniumlibrary==6.9.0
+selenium==4.55.0
+python-dotenv==1.2.5
+robotframework-robocop==9.5.1
